@@ -10,6 +10,11 @@ test('seconds', () => {
   assert.equal(parseDuration('45s'), 45_000);
 });
 
+test('days', () => {
+  assert.equal(parseDuration('2d'), 172_800_000);
+  assert.equal(parseDuration('1d2h'), 93_600_000);
+});
+
 test('rejects text without a unit', () => {
   assert.throws(() => parseDuration('soon'));
 });

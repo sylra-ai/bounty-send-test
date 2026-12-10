@@ -1,5 +1,5 @@
 // parseDuration('1h30m') -> milliseconds. Supported units: s, m, h, d.
-const UNIT = { s: 1000, m: 60_000, h: 3_600_000 };
+const UNIT = { s: 1000, m: 60_000, h: 3_600_000, d: 86_400_000 };
 
 export function parseDuration(text) {
   const re = /(\d+)([smhd])/g;
